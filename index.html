@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js" defer >  </script>
+    <link rel="stylesheet" href="./styles.css"> 
+</head>
+<body>
+    <!--. Crear la estructura HTML mínima
+
+-Un formulario con un campo de texto para ingresar tareas.
+--Un botón para agregar
+-Un lugar en el HTML (por ejemplo un <ul> o <div>) donde se mostrarán las tareas.
+(Opcional) Un botón para borrar todas las tareas.
+
+ */
+-->
+    <header> 
+        <h1> Tareas </h1>
+    </header>
+    <main> 
+        <!--Un formulario con un campo de texto para ingresar tareas.-->
+
+        <section class="container"> 
+
+            <div id="task-form-container"> 
+
+                <h3> Agregar tarea </h3>
+                
+                <form action="#" method="POST" target="_blank" autoccomplete="OFF">
+                    <input type="text" id="task" name="task" placeholder="Escribe la tarea">
+                    
+                    <button type="submit">Agregar Tarea</button>
+                </form>
+
+            </div>
+
+        <!--Un botón para agregar-->
+
+            <div id="div-remove-task"> 
+
+                <h3>Eliminar tarea </h3>
+
+                <input type="text" id="taskToRemove" name="taskToremove" placeholder="Escribe la tarea a eliminar" > 
+
+                <button  id="btnRemoveTask" type="button"> Eliminar Tarea</button>
+                
+            </div>
+
+       <!--Un lugar en el HTML (por ejemplo un <ul> o <div>) donde se mostrarán las tareas.--> 
+            <div id="task-list-container"> 
+
+                <h3> Lista de Tareas </h3>
+
+                <ul id="task-list"> 
+
+                </ul>
+
+            </div>
+        
+        </section>
+        
+    </main>
+    <footer> 
+
+        <p>&copy; Tareas - 2025</p>
+        <a href="https://github.com/alvarolassaletta" target="_blank"> <img class="footer-logo" src="./assets/logo_github.png" alt="logo github"> </a>
+
+    </footer>
+    
+</body>
+</html>
